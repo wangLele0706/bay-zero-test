@@ -10,12 +10,16 @@ for real use.
 
 ## Contents
 
-- `pull-number.mjs` — exports `isValidPullNumber(value)`, a small validation
-  helper used by the test suite.
-- `polling.test.mjs` — `node:test` coverage for pull number validation.
+- `README.md` — this description. The repository intentionally holds no
+  executable code: the previous `pull-number.mjs` helper and its
+  `polling.test.mjs` test suite have been removed, leaving only this Markdown
+  document.
 
 ## Running the tests
 
+There are no tests in this repository, because it no longer ships any code or
+test files.
+
 ```sh
-node --test polling.test.mjs
+# nothing to run — this fixture is documentation only
 ```
